@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_viewessentials\\views\\home\\razordemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|solutionrelative:views\\home\\razordemo.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_viewessentials\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_viewessentials\\views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|solutionrelative:views\\home\\result.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_viewessentials\\views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{8E34D2F6-AB81-4EFD-8933-91FA91E73214}|MVC_ViewEssentials.csproj|solutionrelative:views\\home\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 327,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RazorDemo.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Views\\Home\\RazorDemo.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\RazorDemo.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Views\\Home\\RazorDemo.cshtml",
+              "RelativeToolTip": "Views\\Home\\RazorDemo.cshtml",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAAAGYAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T08:32:51.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Result.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Views\\Home\\Result.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Result.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Views\\Home\\Result.cshtml",
+              "RelativeToolTip": "Views\\Home\\Result.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T08:31:59.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Views\\Home\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\About.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Views\\Home\\About.cshtml",
+              "RelativeToolTip": "Views\\Home\\About.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-11-28T08:30:54.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_ViewEssentials\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAiwDcAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T08:29:54.485Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

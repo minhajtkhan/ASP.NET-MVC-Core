@@ -1,0 +1,103 @@
+﻿<h1>Student Details</h1>
+
+<p>Name: @ViewBag.Name</p>
+
+<p>Age: @ViewBag.Age</p>
+
+@{
+    int marks = 75;
+}
+
+<h2>Student Result</h2>
+
+@if (marks >= 80)
+{
+    <h3>Grade: A</h3>
+}
+else if (marks >= 60)
+{
+    <h3>Grade: B</h3>
+}
+else if (marks >= 40)
+{
+    <h3>Grade: C</h3>
+}
+else
+{
+    <h3>Failed</h3>
+}
+
+<h2>Numbers from 1 to 10</h2>
+
+@for (int i = 1; i <= 10; i++)
+{
+    <p>Number: @i</p>
+}
+
+@{
+    string[] students = { "Ali", "Ahmed", "Sara", "John", "Ayesha" };
+}
+
+<h2>Student List</h2>
+
+@foreach (var student in students)
+{
+    <p>@student</p>
+}
+
+@{
+    int i = 1;
+}
+
+<h2>While Loop Example</h2>
+
+@while (i <= 5)
+{
+    <p>Number: @i</p>
+
+    i++;
+}
+
+@{
+    int day = 3;
+}
+
+<h2>Day Information</h2>
+
+@switch (day)
+{
+    case 1:
+        <p>Monday</p>
+        break;
+
+    case 2:
+        <p>Tuesday</p>
+        break;
+
+    case 3:
+        <p>Wednesday</p>
+        break;
+
+    default:
+        <p>Invalid Day</p>
+        break;
+}
+
+<h2>Student Records</h2>
+
+<table border="1" cellpadding="10">
+
+    <tr>
+        <th>ID</th>
+        <th>Student Name</th>
+    </tr>
+
+    @for (int i = 0; i < ViewBag.Students.Length; i++)
+    {
+        <tr>
+            <td>@(i + 1)</td>
+            <td>@students[i]</td>
+        </tr>
+    }
+
+</table>
