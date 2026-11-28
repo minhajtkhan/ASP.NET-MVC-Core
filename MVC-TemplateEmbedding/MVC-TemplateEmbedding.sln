@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37628.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MVC-TemplateEmbedding", "MVC-TemplateEmbedding.csproj", "{1AE50DE6-9310-4D27-B128-4C71C491EDBF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1AE50DE6-9310-4D27-B128-4C71C491EDBF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1AE50DE6-9310-4D27-B128-4C71C491EDBF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1AE50DE6-9310-4D27-B128-4C71C491EDBF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1AE50DE6-9310-4D27-B128-4C71C491EDBF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2B671690-5898-40D3-97CF-138E0E7BFC4B}
+	EndGlobalSection
+EndGlobal
