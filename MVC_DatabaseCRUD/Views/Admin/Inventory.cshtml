@@ -1,0 +1,59 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Inventory Management";
+    ViewData["AdminPage"] = "inventory";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">INVENTORY <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Monitor all stock, low stock &amp; out of stock items</div>
+    </div>
+</div>
+
+<div class="gv-tabs">
+    <a asp-controller="Admin" asp-action="Inventory" class="gv-tab active">All Stock</a>
+    <a asp-controller="Admin" asp-action="Inventory" asp-route-filter="Low" class="gv-tab">Low Stock</a>
+    <a asp-controller="Admin" asp-action="Inventory" asp-route-filter="Out" class="gv-tab">Out of Stock</a>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="gv-admin-card">
+            <div class="table-responsive">
+                <table class="gv-table" id="inventoryTable">
+                    <thead><tr><th>Product</th><th>SKU</th><th>Current Stock</th><th>Status</th><th>Action</th></tr></thead>
+                    <tbody>
+                        @* Render inventory rows from backend *@
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title"><i class="fas fa-boxes me-2" style="color:var(--gv-blue)"></i>Inventory Update Form</div></div>
+            <div class="gv-admin-card-body">
+                <form method="post" id="invUpdateForm" novalidate>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Product *</label>
+                        <select name="ProductId" class="gv-form-control" required>
+                            <option value="">Select Product</option>
+                            @* Populate products from backend *@
+                        </select>
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Stock Quantity *</label>
+                        <input type="number" name="StockQuantity" class="gv-form-control" min="0" placeholder="0" required />
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Restock Note</label>
+                        <input type="text" name="Note" class="gv-form-control" placeholder="Optional note" />
+                    </div>
+                    <button type="submit" class="btn-gv-green w-100 justify-content-center"><i class="fas fa-sync-alt"></i> Update Stock</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

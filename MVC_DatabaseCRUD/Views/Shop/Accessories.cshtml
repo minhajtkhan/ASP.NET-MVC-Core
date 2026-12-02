@@ -1,0 +1,37 @@
+@{
+    ViewData["Title"] = "Gaming Accessories";
+    ViewData["ActivePage"] = "acc";
+}
+
+<section class="gv-page-header">
+    <div class="gv-container">
+        <span class="gv-badge gv-badge-purple mb-3">ACCESSORIES</span>
+        <h1 class="gv-page-title">GAMING <span class="gv-gradient-text">ACCESSORIES</span></h1>
+        <p style="color:var(--gv-gray-light);max-width:600px;" class="mt-2 mb-0">
+            Controllers, headsets, VR gear, storage expansions, and charging docks.
+        </p>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="gv-tabs mb-4">
+            <button type="button" class="gv-tab active">All Accessories</button>
+            <button type="button" class="gv-tab">Controllers</button>
+            <button type="button" class="gv-tab">Headsets</button>
+            <button type="button" class="gv-tab">VR Gear</button>
+            <button type="button" class="gv-tab">Storage</button>
+            <button type="button" class="gv-tab">Docks &amp; Peripherals</button>
+        </div>
+
+        <div class="row g-4" id="accGrid">
+            @* Render accessories from backend *@
+            <div class="col-12">
+                <div class="gv-glass p-5 text-center" style="color:var(--gv-gray-light);">
+                    <i class="fas fa-headset fa-3x mb-3" style="color:var(--gv-purple)"></i>
+                    <p class="mb-0">Gaming accessories will be rendered here from the backend.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

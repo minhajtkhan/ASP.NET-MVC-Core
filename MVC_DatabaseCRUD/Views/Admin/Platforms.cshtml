@@ -1,0 +1,70 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Platform Management";
+    ViewData["AdminPage"] = "platforms";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">PLATFORM <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Manage PlayStation, Xbox &amp; other gaming platforms</div>
+    </div>
+    <button type="button" class="btn-gv-primary" data-bs-toggle="modal" data-bs-target="#platformModal">
+        <i class="fas fa-plus"></i> Add Platform
+    </button>
+</div>
+
+<div class="gv-admin-card">
+    <div class="table-responsive">
+        <table class="gv-table">
+            <thead><tr><th>Logo</th><th>Platform Name</th><th>Description</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+                @* Render platforms from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Add/Edit Platform Modal -->
+<div class="modal fade" id="platformModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <form method="post" enctype="multipart/form-data" id="platformForm" novalidate>
+                <div class="modal-header">
+                    <h5 class="modal-title">Platform Details</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Platform Name *</label>
+                        <input type="text" name="PlatformName" class="gv-form-control" placeholder="PlayStation / Xbox / Other" required />
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Platform Logo</label>
+                        <input type="file" id="platLogoInput" name="PlatformLogo" accept="image/*" class="gv-form-control" />
+                        <img id="platLogoPreview" style="display:none;max-height:80px;margin-top:10px;border-radius:8px;" />
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Description</label>
+                        <textarea name="Description" rows="3" class="gv-form-control" placeholder="Platform description"></textarea>
+                    </div>
+                    <div class="gv-form-group mb-0">
+                        <label class="gv-form-label">Status</label>
+                        <select name="Status" class="gv-form-control">
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn-gv-ghost" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn-gv-primary"><i class="fas fa-save"></i> Save Platform</button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+<script>gvBindImagePreview('platLogoInput', 'platLogoPreview');</script>
+}

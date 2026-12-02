@@ -1,0 +1,27 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "All Offers";
+    ViewData["AdminPage"] = "offers";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">OFFERS &amp; <span class="gv-gradient-text">COUPONS</span></div>
+        <div class="gv-admin-page-subtitle">Manage promotional offers and discounts</div>
+    </div>
+    <div class="d-flex gap-2">
+        <a asp-controller="Admin" asp-action="Coupons" class="btn-gv-outline"><i class="fas fa-ticket-alt"></i> Coupon Management</a>
+        <a asp-controller="Admin" asp-action="AddOffer" class="btn-gv-primary"><i class="fas fa-plus"></i> Add Offer</a>
+    </div>
+</div>
+
+<div class="gv-admin-card">
+    <div class="table-responsive">
+        <table class="gv-table">
+            <thead><tr><th>Banner</th><th>Offer Name</th><th>Discount Type</th><th>Discount Value</th><th>Start Date</th><th>Expiry Date</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+                @* Render offers from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>

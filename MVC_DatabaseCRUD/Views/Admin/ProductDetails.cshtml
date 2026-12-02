@@ -1,0 +1,41 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Product Details";
+    ViewData["AdminPage"] = "product-details";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">PRODUCT <span class="gv-gradient-text">DETAILS</span></div>
+        <div class="gv-admin-page-subtitle">Bind product details from backend model</div>
+    </div>
+    <div class="d-flex gap-2">
+        <a asp-controller="Admin" asp-action="EditProduct" class="btn-gv-primary"><i class="fas fa-edit"></i> Edit Product</a>
+        <a asp-controller="Admin" asp-action="Products" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> Back</a>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-5">
+        <div class="gv-admin-card p-3">
+            <img src="/images/ps5-console.jpg" alt="Product Image" class="w-100 rounded-3" style="aspect-ratio:4/3;object-fit:cover;" />
+        </div>
+    </div>
+    <div class="col-lg-7">
+        <div class="gv-admin-card h-100">
+            <div class="gv-admin-card-header">
+                <div class="gv-admin-card-title">Product Name</div>
+                <span class="gv-badge gv-badge-green">Status</span>
+            </div>
+            <div class="gv-admin-card-body">
+                <p style="color:var(--gv-gray-light);">Bind product description here.</p>
+                <div class="row g-3 my-3">
+                    <div class="col-4"><div class="gv-stat-card p-3"><div class="gv-stat-label">Sale Price</div><div class="gv-stat-value" style="font-size:1.3rem;color:var(--gv-purple);">$0.00</div></div></div>
+                    <div class="col-4"><div class="gv-stat-card p-3"><div class="gv-stat-label">Regular</div><div class="gv-stat-value" style="font-size:1.3rem;">$0.00</div></div></div>
+                    <div class="col-4"><div class="gv-stat-card p-3"><div class="gv-stat-label">Stock</div><div class="gv-stat-value" style="font-size:1.3rem;color:var(--gv-green);">0</div></div></div>
+                </div>
+                <table class="gv-table"><tbody>@* Bind specs rows *@</tbody></table>
+            </div>
+        </div>
+    </div>
+</div>

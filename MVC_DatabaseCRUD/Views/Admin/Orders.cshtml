@@ -1,0 +1,50 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Order Management";
+    ViewData["AdminPage"] = "orders";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">ORDER <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">View and manage customer orders across all statuses</div>
+    </div>
+</div>
+
+<div class="gv-tabs">
+    <a asp-controller="Admin" asp-action="Orders" class="gv-tab active">All Orders</a>
+    <a asp-controller="Admin" asp-action="Orders" asp-route-status="Pending" class="gv-tab">Pending Orders</a>
+    <a asp-controller="Admin" asp-action="Orders" asp-route-status="Processing" class="gv-tab">Processing Orders</a>
+    <a asp-controller="Admin" asp-action="Orders" asp-route-status="Shipped" class="gv-tab">Shipped Orders</a>
+    <a asp-controller="Admin" asp-action="Orders" asp-route-status="Delivered" class="gv-tab">Delivered Orders</a>
+    <a asp-controller="Admin" asp-action="Orders" asp-route-status="Cancelled" class="gv-tab">Cancelled Orders</a>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-header">
+        <input type="text" id="orderSearch" class="gv-form-control" style="max-width:300px;" placeholder="Search orders..." />
+    </div>
+    <div class="table-responsive">
+        <table class="gv-table" id="ordersTable">
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Products</th>
+                    <th>Order Date</th>
+                    <th>Total Amount</th>
+                    <th>Payment Method</th>
+                    <th>Order Status</th>
+                    <th>View Details</th>
+                </tr>
+            </thead>
+            <tbody>
+                @* Render order rows from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+<script>gvBindTableSearch('orderSearch', 'ordersTable');</script>
+}

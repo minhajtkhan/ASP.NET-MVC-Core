@@ -1,0 +1,84 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Website Content Management";
+    ViewData["AdminPage"] = "content";
+    var pages = new[]
+    {
+        new { Id = "about", Name = "About Us", Icon = "fa-info-circle" },
+        new { Id = "contact", Name = "Contact Information", Icon = "fa-envelope" },
+        new { Id = "privacy", Name = "Privacy Policy", Icon = "fa-shield-alt" },
+        new { Id = "terms", Name = "Terms & Conditions", Icon = "fa-file-contract" },
+        new { Id = "returns", Name = "Return Policy", Icon = "fa-undo" },
+        new { Id = "shipping", Name = "Shipping Policy", Icon = "fa-truck" },
+        new { Id = "faq", Name = "FAQ", Icon = "fa-question-circle" },
+        new { Id = "footer", Name = "Footer Content", Icon = "fa-window-minimize" },
+        new { Id = "social", Name = "Social Media Links", Icon = "fa-share-alt" }
+    };
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">WEBSITE CONTENT <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Edit storefront pages, policies, FAQ, footer &amp; social links</div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-3">
+        <div class="gv-admin-card p-3 d-flex flex-column gap-1">
+            @for (int i = 0; i < pages.Length; i++)
+            {
+                var p = pages[i];
+                <button type="button" class="gv-filter-btn cms-tab @(i == 0 ? "active" : "")" data-target="cms-@p.Id">
+                    <i class="fas @p.Icon me-2"></i>@p.Name
+                </button>
+            }
+        </div>
+    </div>
+
+    <div class="col-lg-9">
+        @for (int i = 0; i < pages.Length; i++)
+        {
+            var p = pages[i];
+            <div class="gv-admin-card cms-pane" id="cms-@p.Id" style="display:@(i == 0 ? "block" : "none");">
+                <div class="gv-admin-card-header">
+                    <div class="gv-admin-card-title"><i class="fas @p.Icon me-2" style="color:var(--gv-purple)"></i>Edit: @p.Name</div>
+                </div>
+                <div class="gv-admin-card-body">
+                    <form method="post">
+                        <input type="hidden" name="PageKey" value="@p.Id" />
+                        <div class="gv-form-group">
+                            <label class="gv-form-label">Page Heading</label>
+                            <input type="text" name="Title" class="gv-form-control" placeholder="Enter heading for @p.Name" required />
+                        </div>
+                        <div class="d-flex gap-2 mb-2 p-2 rounded" style="background:rgba(255,255,255,0.03);border:1px solid var(--gv-border);">
+                            <button type="button" class="btn-gv-ghost py-1 px-2"><i class="fas fa-bold"></i></button>
+                            <button type="button" class="btn-gv-ghost py-1 px-2"><i class="fas fa-italic"></i></button>
+                            <button type="button" class="btn-gv-ghost py-1 px-2"><i class="fas fa-heading"></i></button>
+                            <button type="button" class="btn-gv-ghost py-1 px-2"><i class="fas fa-list-ul"></i></button>
+                            <button type="button" class="btn-gv-ghost py-1 px-2"><i class="fas fa-link"></i></button>
+                        </div>
+                        <div class="gv-form-group">
+                            <label class="gv-form-label">Content Body</label>
+                            <textarea name="Body" rows="10" class="gv-form-control" placeholder="Enter @p.Name content..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-gv-primary"><i class="fas fa-save"></i> Save @p.Name</button>
+                    </form>
+                </div>
+            </div>
+        }
+    </div>
+</div>
+
+@section Scripts {
+<script>
+    document.querySelectorAll('.cms-tab').forEach(btn => {
+        btn.addEventListener('click', function () {
+            document.querySelectorAll('.cms-tab').forEach(b => b.classList.remove('active'));
+            this.classList.add('active');
+            document.querySelectorAll('.cms-pane').forEach(p => p.style.display = 'none');
+            document.getElementById(this.dataset.target).style.display = 'block';
+        });
+    });
+</script>
+}

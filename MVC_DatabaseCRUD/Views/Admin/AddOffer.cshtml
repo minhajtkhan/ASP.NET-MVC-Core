@@ -1,0 +1,75 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Add Offer";
+    ViewData["AdminPage"] = "offer-add";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">ADD <span class="gv-gradient-text">OFFER</span></div>
+        <div class="gv-admin-page-subtitle">Create a new promotional discount offer</div>
+    </div>
+    <a asp-controller="Admin" asp-action="Offers" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> All Offers</a>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-body">
+        <form method="post" enctype="multipart/form-data" id="addOfferForm" novalidate>
+            <div class="row g-3">
+                <div class="col-md-6">
+                    <label class="gv-form-label">Offer Name *</label>
+                    <input type="text" name="OfferName" class="gv-form-control" placeholder="Enter offer name" required />
+                </div>
+                <div class="col-md-3">
+                    <label class="gv-form-label">Discount Type *</label>
+                    <select name="DiscountType" class="gv-form-control" required>
+                        <option value="Percentage">Percentage (%)</option>
+                        <option value="Fixed">Fixed Amount ($)</option>
+                    </select>
+                </div>
+                <div class="col-md-3">
+                    <label class="gv-form-label">Discount Value *</label>
+                    <input type="number" step="0.01" name="DiscountValue" class="gv-form-control" placeholder="0" required />
+                </div>
+                <div class="col-md-4">
+                    <label class="gv-form-label">Start Date *</label>
+                    <input type="date" name="StartDate" class="gv-form-control" required />
+                </div>
+                <div class="col-md-4">
+                    <label class="gv-form-label">Expiry Date *</label>
+                    <input type="date" name="ExpiryDate" class="gv-form-control" required />
+                </div>
+                <div class="col-md-4">
+                    <label class="gv-form-label">Status</label>
+                    <select name="Status" class="gv-form-control">
+                        <option value="Active">Active</option>
+                        <option value="Scheduled">Scheduled</option>
+                        <option value="Inactive">Inactive</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label class="gv-form-label">Applicable Products</label>
+                    <select name="ApplicableProductIds" class="gv-form-control" multiple style="min-height:130px;">
+                        @* Populate products from backend *@
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <label class="gv-form-label">Offer Banner</label>
+                    <label class="gv-upload-zone d-block p-3 mb-2" for="offerImgInput">
+                        <i class="fas fa-image" style="font-size:1.8rem;"></i>
+                        <div class="text-white fw-semibold">Upload Offer Banner</div>
+                        <input type="file" id="offerImgInput" name="OfferBanner" accept="image/*" class="d-none" />
+                    </label>
+                    <img id="offerImgPreview" style="display:none;max-height:120px;border-radius:8px;object-fit:cover;" />
+                </div>
+                <div class="col-12 pt-2">
+                    <button type="submit" class="btn-gv-primary"><i class="fas fa-save"></i> Save Offer</button>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+<script>gvBindImagePreview('offerImgInput', 'offerImgPreview');</script>
+}

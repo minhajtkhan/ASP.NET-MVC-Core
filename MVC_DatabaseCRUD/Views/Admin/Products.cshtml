@@ -1,0 +1,49 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "All Products";
+    ViewData["AdminPage"] = "products";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">PRODUCT <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Manage consoles, physical game CDs &amp; accessories</div>
+    </div>
+    <a asp-controller="Admin" asp-action="AddProduct" class="btn-gv-primary"><i class="fas fa-plus"></i> Add New Product</a>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-header">
+        <div class="d-flex flex-wrap gap-2 align-items-center flex-grow-1">
+            <input type="text" id="productSearchInput" class="gv-form-control" style="max-width:300px;" placeholder="Search products..." />
+            <select id="productPlatformFilter" class="gv-form-control" style="max-width:200px;">
+                <option value="">All Platforms</option>
+                @* Populate platforms from backend *@
+            </select>
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="gv-table" id="productsTable">
+            <thead>
+                <tr>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Platform</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Condition</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @* Render product rows from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+<script>gvBindTableSearch('productSearchInput', 'productsTable');</script>
+}

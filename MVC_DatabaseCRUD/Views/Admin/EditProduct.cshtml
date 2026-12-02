@@ -1,0 +1,125 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Edit Product";
+    ViewData["AdminPage"] = "product-edit";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">EDIT <span class="gv-gradient-text">PRODUCT</span></div>
+        <div class="gv-admin-page-subtitle">Update existing product details</div>
+    </div>
+    <a asp-controller="Admin" asp-action="Products" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> Back to Products</a>
+</div>
+
+<form method="post" enctype="multipart/form-data" id="editProductForm" class="needs-validation" novalidate>
+    <input type="hidden" name="Id" />
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div class="gv-admin-card mb-4">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Product Details</div></div>
+                <div class="gv-admin-card-body">
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Product Name *</label>
+                        <input type="text" name="ProductName" class="gv-form-control" required />
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Product Description *</label>
+                        <textarea name="Description" rows="4" class="gv-form-control" required></textarea>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label class="gv-form-label">Category</label>
+                            <select name="CategoryId" class="gv-form-control"><option value="">Select Category</option></select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="gv-form-label">Platform</label>
+                            <select name="PlatformId" class="gv-form-control"><option value="">Select Platform</option></select>
+                        </div>
+                        <div class="col-md-4">
+                            <label class="gv-form-label">Brand</label>
+                            <input type="text" name="Brand" class="gv-form-control" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gv-admin-card">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Pricing, Stock &amp; Specifications</div></div>
+                <div class="gv-admin-card-body">
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-3">
+                            <label class="gv-form-label">Regular Price ($)</label>
+                            <input type="number" step="0.01" name="RegularPrice" class="gv-form-control" required />
+                        </div>
+                        <div class="col-md-3">
+                            <label class="gv-form-label">Discount Price ($)</label>
+                            <input type="number" step="0.01" name="DiscountPrice" class="gv-form-control" />
+                        </div>
+                        <div class="col-md-3">
+                            <label class="gv-form-label">Stock Quantity</label>
+                            <input type="number" name="StockQuantity" class="gv-form-control" required />
+                        </div>
+                        <div class="col-md-3">
+                            <label class="gv-form-label">Condition</label>
+                            <select name="Condition" class="gv-form-control">
+                                <option value="New">New</option>
+                                <option value="Pre-Owned">Pre-Owned</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label class="gv-form-label">Release Date</label>
+                            <input type="date" name="ReleaseDate" class="gv-form-control" />
+                        </div>
+                        <div class="col-md-8">
+                            <label class="gv-form-label">Specifications</label>
+                            <textarea name="Specifications" rows="4" class="gv-form-control"></textarea>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="gv-admin-card mb-4">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Product Image</div></div>
+                <div class="gv-admin-card-body">
+                    <img id="editProductPreview" alt="Preview" class="w-100 rounded-3 mb-3" style="max-height:200px;object-fit:cover;display:none;" />
+                    <label class="gv-upload-zone d-block p-3" for="editProductImg">
+                        <i class="fas fa-sync-alt" style="font-size:1.5rem;"></i>
+                        <div class="text-white fw-semibold" style="font-size:13px;">Upload / Replace Image</div>
+                        <input type="file" id="editProductImg" name="ProductImages" accept="image/*" multiple class="d-none" />
+                    </label>
+                </div>
+            </div>
+
+            <div class="gv-admin-card">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Publish Settings</div></div>
+                <div class="gv-admin-card-body">
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Publish Status</label>
+                        <select name="PublishStatus" class="gv-form-control">
+                            <option value="Published">Published</option>
+                            <option value="Draft">Draft</option>
+                        </select>
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input class="form-check-input" type="checkbox" id="editFeat" name="IsFeatured" />
+                        <label class="form-check-label text-white" for="editFeat">Featured Product</label>
+                    </div>
+                    <div class="form-check form-switch mb-4">
+                        <input class="form-check-input" type="checkbox" id="editBest" name="IsBestSeller" />
+                        <label class="form-check-label text-white" for="editBest">Best Seller</label>
+                    </div>
+                    <button type="submit" class="btn-gv-primary w-100 justify-content-center"><i class="fas fa-save"></i> Update Product</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+<script>gvBindImagePreview('editProductImg', 'editProductPreview');</script>
+}

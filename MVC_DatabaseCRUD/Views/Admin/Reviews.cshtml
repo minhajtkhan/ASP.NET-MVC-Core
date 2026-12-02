@@ -1,0 +1,23 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Reviews Management";
+    ViewData["AdminPage"] = "reviews";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">REVIEWS <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Approve, reject or delete customer reviews</div>
+    </div>
+</div>
+
+<div class="gv-admin-card">
+    <div class="table-responsive">
+        <table class="gv-table">
+            <thead><tr><th>Product Name</th><th>Customer Name</th><th>Rating</th><th>Review Description</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+                @* Render customer reviews from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>

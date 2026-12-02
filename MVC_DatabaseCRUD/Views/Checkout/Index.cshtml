@@ -1,0 +1,124 @@
+@{
+    ViewData["Title"] = "Checkout";
+    ViewData["ActivePage"] = "checkout";
+}
+
+<section class="gv-page-header">
+    <div class="gv-container">
+        <h1 class="gv-page-title">SECURE <span class="gv-gradient-text">CHECKOUT</span></h1>
+        <div class="gv-breadcrumb">
+            <a asp-controller="Home" asp-action="Index">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:10px;"></i>
+            <a asp-controller="Cart" asp-action="Index">Cart</a>
+            <i class="fas fa-chevron-right" style="font-size:10px;"></i>
+            <span>Checkout</span>
+        </div>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <form method="post" id="checkoutForm" class="needs-validation" novalidate>
+            <div class="row g-4">
+                <div class="col-lg-8">
+                    <div class="gv-glass p-4 mb-4">
+                        <h5 class="mb-4"><i class="fas fa-map-marker-alt me-2" style="color:var(--gv-purple)"></i>1. Shipping Information</h5>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="gv-form-label">First Name *</label>
+                                <input type="text" name="FirstName" class="gv-form-control" placeholder="First name" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="gv-form-label">Last Name *</label>
+                                <input type="text" name="LastName" class="gv-form-control" placeholder="Last name" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="gv-form-label">Email Address *</label>
+                                <input type="email" name="Email" class="gv-form-control" placeholder="Email address" required />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="gv-form-label">Phone Number *</label>
+                                <input type="tel" name="Phone" class="gv-form-control" placeholder="Phone number" required />
+                            </div>
+                            <div class="col-12">
+                                <label class="gv-form-label">Street Address *</label>
+                                <input type="text" name="Address" class="gv-form-control" placeholder="Street address" required />
+                            </div>
+                            <div class="col-md-5">
+                                <label class="gv-form-label">City *</label>
+                                <input type="text" name="City" class="gv-form-control" placeholder="City" required />
+                            </div>
+                            <div class="col-md-4">
+                                <label class="gv-form-label">State / Province *</label>
+                                <input type="text" name="State" class="gv-form-control" placeholder="State / Province" required />
+                            </div>
+                            <div class="col-md-3">
+                                <label class="gv-form-label">ZIP Code *</label>
+                                <input type="text" name="Zip" class="gv-form-control" placeholder="ZIP code" required />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="gv-glass p-4">
+                        <h5 class="mb-4"><i class="fas fa-credit-card me-2" style="color:var(--gv-blue)"></i>2. Payment Method</h5>
+                        <div class="row g-3 mb-4">
+                            <div class="col-md-4">
+                                <label class="gv-glass-purple p-3 d-flex align-items-center gap-2 w-100">
+                                    <input type="radio" name="PaymentMethod" value="Card" class="form-check-input mt-0" checked />
+                                    <span style="font-family:var(--font-rajdhani);font-weight:700;"><i class="fas fa-credit-card me-1"></i>Credit / Debit</span>
+                                </label>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="gv-glass p-3 d-flex align-items-center gap-2 w-100">
+                                    <input type="radio" name="PaymentMethod" value="PayPal" class="form-check-input mt-0" />
+                                    <span style="font-family:var(--font-rajdhani);font-weight:700;"><i class="fab fa-paypal me-1"></i>PayPal</span>
+                                </label>
+                            </div>
+                            <div class="col-md-4">
+                                <label class="gv-glass p-3 d-flex align-items-center gap-2 w-100">
+                                    <input type="radio" name="PaymentMethod" value="COD" class="form-check-input mt-0" />
+                                    <span style="font-family:var(--font-rajdhani);font-weight:700;"><i class="fas fa-money-bill-wave me-1"></i>Cash on Delivery</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="row g-3">
+                            <div class="col-12">
+                                <label class="gv-form-label">Card Number</label>
+                                <input type="text" name="CardNumber" class="gv-form-control" placeholder="XXXX XXXX XXXX XXXX" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="gv-form-label">Expiry Date</label>
+                                <input type="text" name="CardExpiry" class="gv-form-control" placeholder="MM / YY" />
+                            </div>
+                            <div class="col-md-6">
+                                <label class="gv-form-label">CVV</label>
+                                <input type="password" name="CardCvv" class="gv-form-control" placeholder="•••" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div class="gv-glass-neon p-4">
+                        <h5 class="mb-4">Order Summary</h5>
+                        <div id="checkoutItems" class="mb-3" style="font-size:13px;color:var(--gv-gray-light);">
+                            @* Render checkout line items from backend *@
+                            No items loaded.
+                        </div>
+                        <div class="d-flex justify-content-between mb-2" style="color:var(--gv-gray-light);">
+                            <span>Shipping</span><strong style="color:var(--gv-green);">$0.00</strong>
+                        </div>
+                        <div class="d-flex justify-content-between pt-3 mb-4" style="border-top:1px solid var(--gv-border);">
+                            <span style="font-family:var(--font-orbitron);font-weight:700;">TOTAL</span>
+                            <span class="gv-price-current" style="font-size:1.4rem;">$0.00</span>
+                        </div>
+                        <button type="submit" class="btn-gv-green w-100 justify-content-center">
+                            <i class="fas fa-lock"></i> Place Order
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+</section>

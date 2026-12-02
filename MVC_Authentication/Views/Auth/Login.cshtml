@@ -1,0 +1,46 @@
+﻿@{
+    ViewData["Title"] = "Login";
+}
+
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <div class="gv-animated-border p-1">
+                    <div class="gv-glass p-4 p-md-5" style="background:rgba(13,17,23,0.96);">
+                        <div class="text-center mb-4">
+                            <span class="gv-section-pill">Player Portal</span>
+                            <h2 class="mt-2">WELCOME <span class="gv-gradient-text">BACK</span></h2>
+                            <p style="color:var(--gv-gray-light);font-size:14px;">Sign in to your GAMEVERSE account.</p>
+                        </div>
+
+                        <form method="post" id="loginForm" novalidate>
+                            <div class="gv-form-group">
+                                <label class="gv-form-label">Email Address</label>
+                                <input type="email" name="Email" class="gv-form-control" placeholder="Enter your email" required />
+                            </div>
+                            <div class="gv-form-group">
+                                <div class="d-flex justify-content-between">
+                                    <label class="gv-form-label">Password</label>
+                                    <a href="#" style="font-size:12px;color:var(--gv-blue);">Forgot password?</a>
+                                </div>
+                                <input type="password" name="Password" class="gv-form-control" placeholder="Enter your password" required />
+                            </div>
+                            <div class="form-check mb-4">
+                                <input class="form-check-input" type="checkbox" name="RememberMe" id="rememberMe" />
+                                <label class="form-check-label" for="rememberMe" style="font-size:13px;color:var(--gv-gray-light);">Remember me</label>
+                            </div>
+                            <button type="submit" class="btn-gv-primary w-100 justify-content-center mb-3">
+                                <i class="fas fa-sign-in-alt"></i> Sign In
+                            </button>
+                        </form>
+
+                        <div class="text-center mt-4" style="font-size:14px;color:var(--gv-gray-light);">
+                            New player? <a asp-controller="Account" asp-action="Register" style="color:var(--gv-blue);font-weight:600;">Create an Account</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

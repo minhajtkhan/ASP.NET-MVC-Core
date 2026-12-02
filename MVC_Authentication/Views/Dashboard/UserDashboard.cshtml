@@ -1,0 +1,14 @@
+﻿@model MVC_Authentication.Models.User
+@{
+    ViewData["Title"] = "My Dashboard";
+}
+
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="gv-glass p-4">
+            <h2>Welcome back, <span class="gv-gradient-text">@Model.FullName</span>!</h2>
+            <p>Gamertag: <strong>@Model.Username</strong> | Platform: <strong>@(Model.FavoritePlatform ?? "None")</strong></p>
+            <a asp-controller="Auth" asp-action="Logout" class="btn-gv-outline mt-2">Logout</a>
+        </div>
+    </div>
+</section>

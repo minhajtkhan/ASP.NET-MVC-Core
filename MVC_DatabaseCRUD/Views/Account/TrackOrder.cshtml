@@ -1,0 +1,64 @@
+@{
+    ViewData["Title"] = "Order Tracking";
+}
+
+<section class="gv-page-header">
+    <div class="gv-container">
+        <h1 class="gv-page-title">ORDER <span class="gv-gradient-text">TRACKING</span></h1>
+        <div class="gv-breadcrumb">
+            <a asp-controller="Home" asp-action="Index">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:10px;"></i>
+            <span>Track Order</span>
+        </div>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="gv-glass p-4 mb-4">
+            <form method="get" class="row g-3 align-items-end">
+                <div class="col-md-5">
+                    <label class="gv-form-label">Order ID</label>
+                    <input type="text" name="orderId" class="gv-form-control" placeholder="Enter your Order ID" required />
+                </div>
+                <div class="col-md-5">
+                    <label class="gv-form-label">Billing Email</label>
+                    <input type="email" name="email" class="gv-form-control" placeholder="Enter your billing email" />
+                </div>
+                <div class="col-md-2">
+                    <button type="submit" class="btn-gv-primary w-100 justify-content-center"><i class="fas fa-search"></i> Track</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="gv-glass-neon p-4 p-md-5">
+            <div class="d-flex justify-content-between align-items-center flex-wrap gap-3 mb-5">
+                <div>
+                    <span class="gv-badge gv-badge-blue mb-2">ORDER STATUS</span>
+                    <h3 class="mb-1">Order <span class="gv-gradient-text">#---</span></h3>
+                    <div style="font-size:13px;color:var(--gv-gray-light);">Bind live shipment tracking milestones from your backend.</div>
+                </div>
+                <a asp-controller="Account" asp-action="Orders" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> Order History</a>
+            </div>
+
+            <div class="gv-order-steps mb-5">
+                <div class="gv-order-step">
+                    <div class="gv-step-dot"><i class="fas fa-check"></i></div>
+                    <div class="gv-step-label">Order Placed</div>
+                </div>
+                <div class="gv-order-step">
+                    <div class="gv-step-dot"><i class="fas fa-box"></i></div>
+                    <div class="gv-step-label">Processing</div>
+                </div>
+                <div class="gv-order-step">
+                    <div class="gv-step-dot"><i class="fas fa-shipping-fast"></i></div>
+                    <div class="gv-step-label">Shipped</div>
+                </div>
+                <div class="gv-order-step">
+                    <div class="gv-step-dot"><i class="fas fa-home"></i></div>
+                    <div class="gv-step-label">Delivered</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

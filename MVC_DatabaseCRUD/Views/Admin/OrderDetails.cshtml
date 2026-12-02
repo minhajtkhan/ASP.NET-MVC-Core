@@ -1,0 +1,57 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Order Details";
+    ViewData["AdminPage"] = "orders";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">ORDER <span class="gv-gradient-text">DETAILS</span></div>
+        <div class="gv-admin-page-subtitle">Bind order details from backend</div>
+    </div>
+    <a asp-controller="Admin" asp-action="Orders" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> All Orders</a>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="gv-admin-card mb-4">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title">Order Line Items</div></div>
+            <div class="table-responsive">
+                <table class="gv-table">
+                    <thead><tr><th>Product</th><th>Qty</th><th>Unit Price</th><th>Subtotal</th></tr></thead>
+                    <tbody>@* Render order items from backend *@</tbody>
+                </table>
+            </div>
+        </div>
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title">Customer &amp; Shipping Information</div></div>
+            <div class="gv-admin-card-body" style="color:var(--gv-gray-light);">
+                Bind customer details and shipping address here.
+            </div>
+        </div>
+    </div>
+    <div class="col-lg-4">
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title">Update Order Status</div></div>
+            <div class="gv-admin-card-body">
+                <form method="post">
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Order Status</label>
+                        <select name="Status" class="gv-form-control">
+                            <option value="Pending">Pending</option>
+                            <option value="Processing">Processing</option>
+                            <option value="Shipped">Shipped</option>
+                            <option value="Delivered">Delivered</option>
+                            <option value="Cancelled">Cancelled</option>
+                        </select>
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Tracking Number</label>
+                        <input type="text" name="TrackingNumber" class="gv-form-control" placeholder="Enter tracking number" />
+                    </div>
+                    <button type="submit" class="btn-gv-primary w-100 justify-content-center"><i class="fas fa-save"></i> Update Status</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

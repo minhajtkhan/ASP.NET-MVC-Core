@@ -1,0 +1,46 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Navigation Management";
+    ViewData["AdminPage"] = "navigation";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">NAVIGATION <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Manage menu items, labels, URLs, display order &amp; visibility</div>
+    </div>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-8">
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title">Navigation Menu Items</div></div>
+            <div class="table-responsive">
+                <table class="gv-table" id="navTable">
+                    <thead><tr><th>Order</th><th>Menu Label</th><th>Menu URL</th><th>Visible</th><th>Actions</th></tr></thead>
+                    <tbody>
+                        @* Render navigation menu items from backend *@
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-4">
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title">Add Menu Item</div></div>
+            <div class="gv-admin-card-body">
+                <form method="post" id="addNavForm" novalidate>
+                    <div class="gv-form-group"><label class="gv-form-label">Menu Label *</label><input type="text" name="Label" class="gv-form-control" placeholder="Enter menu label" required /></div>
+                    <div class="gv-form-group"><label class="gv-form-label">Menu URL *</label><input type="text" name="Url" class="gv-form-control" placeholder="/Shop" required /></div>
+                    <div class="gv-form-group"><label class="gv-form-label">Display Order</label><input type="number" name="DisplayOrder" class="gv-form-control" value="1" /></div>
+                    <div class="form-check form-switch mb-4">
+                        <input class="form-check-input" type="checkbox" name="IsVisible" id="navVisible" checked />
+                        <label class="form-check-label text-white" for="navVisible">Visible in Navbar</label>
+                    </div>
+                    <button type="submit" class="btn-gv-blue w-100 justify-content-center"><i class="fas fa-plus"></i> Save Menu Item</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

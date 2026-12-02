@@ -1,0 +1,31 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "All Categories";
+    ViewData["AdminPage"] = "categories";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">CATEGORY <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Manage storefront categories</div>
+    </div>
+    <a asp-controller="Admin" asp-action="AddCategory" class="btn-gv-primary"><i class="fas fa-plus"></i> Add Category</a>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-header">
+        <input type="text" id="catSearch" class="gv-form-control" style="max-width:280px;" placeholder="Search categories..." />
+    </div>
+    <div class="table-responsive">
+        <table class="gv-table" id="categoriesTable">
+            <thead><tr><th>Category</th><th>Description</th><th>Products</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+                @* Render categories from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+<script>gvBindTableSearch('catSearch', 'categoriesTable');</script>
+}

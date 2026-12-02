@@ -1,0 +1,84 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Banner Management";
+    ViewData["AdminPage"] = "banners";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">BANNER <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Add, preview &amp; manage storefront banners</div>
+    </div>
+</div>
+
+<div class="row g-4 mb-4">
+    <div class="col-lg-6">
+        <div class="gv-admin-card h-100">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title"><i class="fas fa-plus-circle me-2" style="color:var(--gv-purple)"></i>Add New Banner</div></div>
+            <div class="gv-admin-card-body">
+                <form method="post" enctype="multipart/form-data" id="bannerForm" novalidate>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Banner Title *</label>
+                        <input type="text" id="bTitle" name="BannerTitle" class="gv-form-control" placeholder="Enter banner title" required />
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Subtitle *</label>
+                        <input type="text" id="bSubtitle" name="Subtitle" class="gv-form-control" placeholder="Enter banner subtitle" required />
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-6">
+                            <label class="gv-form-label">Button Text</label>
+                            <input type="text" id="bBtnText" name="ButtonText" class="gv-form-control" placeholder="e.g. Shop Now" />
+                        </div>
+                        <div class="col-md-6">
+                            <label class="gv-form-label">Button URL</label>
+                            <input type="text" id="bBtnUrl" name="ButtonUrl" class="gv-form-control" placeholder="/Shop" />
+                        </div>
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Banner Image Upload</label>
+                        <input type="file" id="bImgInput" name="BannerImage" accept="image/*" class="gv-form-control" />
+                    </div>
+                    <button type="submit" class="btn-gv-primary"><i class="fas fa-save"></i> Save Banner</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-6">
+        <div class="gv-admin-card h-100">
+            <div class="gv-admin-card-header"><div class="gv-admin-card-title"><i class="fas fa-eye me-2" style="color:var(--gv-blue)"></i>Banner Preview</div></div>
+            <div class="gv-admin-card-body d-flex align-items-center">
+                <div class="position-relative w-100 rounded-4 overflow-hidden" style="min-height:280px;border:1px solid var(--gv-purple);">
+                    <img id="bImgPreview" src="/images/hero-cyberpunk.jpg" alt="Banner Preview" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0.45;" />
+                    <div style="position:relative;z-index:1;padding:36px;background:linear-gradient(90deg,rgba(8,9,13,0.92),rgba(8,9,13,0.35));min-height:280px;display:flex;flex-direction:column;justify-content:center;">
+                        <h3 id="prevTitle" class="mb-2">Banner Title</h3>
+                        <p id="prevSub" style="color:var(--gv-gray-light);font-size:14px;max-width:420px;" class="mb-4">Banner subtitle preview</p>
+                        <div><span id="prevBtn" class="btn-gv-primary" style="padding:9px 20px;font-size:12px;">Button</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-header"><div class="gv-admin-card-title">All Banners</div></div>
+    <div class="table-responsive">
+        <table class="gv-table">
+            <thead><tr><th>Image</th><th>Title</th><th>Subtitle</th><th>Button</th><th>Status</th><th>Actions</th></tr></thead>
+            <tbody>
+                @* Render banners from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+    gvBindImagePreview('bImgInput', 'bImgPreview');
+    document.getElementById('bTitle').addEventListener('input', e => document.getElementById('prevTitle').textContent = e.target.value || 'Banner Title');
+    document.getElementById('bSubtitle').addEventListener('input', e => document.getElementById('prevSub').textContent = e.target.value || 'Banner subtitle preview');
+    document.getElementById('bBtnText').addEventListener('input', e => document.getElementById('prevBtn').textContent = e.target.value || 'Button');
+</script>
+}

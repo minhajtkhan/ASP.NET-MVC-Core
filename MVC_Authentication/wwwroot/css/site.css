@@ -1,0 +1,56 @@
+/* GAMEVERSE Bootstrap Dark Theme Enhancements */
+.dropdown-item:hover, .dropdown-item:focus {
+  background: rgba(147,51,234,0.18) !important;
+  color: #ffffff !important;
+}
+.form-check-input {
+  background-color: rgba(255,255,255,0.08);
+  border-color: rgba(147,51,234,0.4);
+  cursor: pointer;
+}
+.form-check-input:checked {
+  background-color: #9333EA;
+  border-color: #9333EA;
+}
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(147,51,234,0.35);
+}
+.accordion-item {
+  background: rgba(17,24,39,0.75);
+  border: 1px solid rgba(147,51,234,0.25);
+  color: #ffffff;
+  margin-bottom: 12px;
+  border-radius: 12px !important;
+  overflow: hidden;
+}
+.accordion-button {
+  background: rgba(17,24,39,0.9);
+  color: #ffffff;
+  font-family: 'Orbitron', monospace;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+.accordion-button:not(.collapsed) {
+  background: rgba(147,51,234,0.18);
+  color: #00D4FF;
+  box-shadow: none;
+}
+.accordion-button::after {
+  filter: invert(1);
+}
+.accordion-body {
+  color: #9CA3AF;
+  line-height: 1.7;
+}
+.pagination .page-link {
+  background: rgba(17,24,39,0.9);
+  border: 1px solid rgba(147,51,234,0.25);
+  color: #9CA3AF;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+}
+.pagination .page-link:hover, .pagination .page-item.active .page-link {
+  background: #9333EA;
+  border-color: #9333EA;
+  color: #ffffff;
+}

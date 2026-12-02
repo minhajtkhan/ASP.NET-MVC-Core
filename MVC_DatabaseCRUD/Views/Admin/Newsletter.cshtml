@@ -1,0 +1,45 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Newsletter Management";
+    ViewData["AdminPage"] = "newsletter";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">NEWSLETTER <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">View and export newsletter subscribers</div>
+    </div>
+    <button type="button" class="btn-gv-green" onclick="exportSubscribersCsv()"><i class="fas fa-file-export"></i> Export CSV</button>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-header">
+        <input type="text" id="subSearch" class="gv-form-control" style="max-width:300px;" placeholder="Search subscriber email..." />
+    </div>
+    <div class="table-responsive">
+        <table class="gv-table" id="subscribersTable">
+            <thead><tr><th>Subscriber Email</th><th>Subscription Date</th><th>Status</th><th>Delete Action</th></tr></thead>
+            <tbody>
+                @* Render subscribers from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+<script>
+    gvBindTableSearch('subSearch', 'subscribersTable');
+    function exportSubscribersCsv() {
+        const rows = [['Email', 'SubscriptionDate', 'Status']];
+        document.querySelectorAll('#subscribersTable tbody tr').forEach(tr => {
+            const tds = tr.querySelectorAll('td');
+            if (tds.length >= 3) rows.push([tds[0].textContent.trim(), tds[1].textContent.trim(), tds[2].textContent.trim()]);
+        });
+        const blob = new Blob([rows.map(r => r.join(',')).join('\n')], { type: 'text/csv' });
+        const a = document.createElement('a');
+        a.href = URL.createObjectURL(blob);
+        a.download = 'subscribers.csv';
+        a.click();
+    }
+</script>
+}

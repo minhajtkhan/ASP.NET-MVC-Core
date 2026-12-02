@@ -1,0 +1,30 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "All Customers";
+    ViewData["AdminPage"] = "customers";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">CUSTOMER <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">View registered customers &amp; order histories</div>
+    </div>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-header">
+        <input type="text" id="custSearch" class="gv-form-control" style="max-width:300px;" placeholder="Search customers..." />
+    </div>
+    <div class="table-responsive">
+        <table class="gv-table" id="customersTable">
+            <thead><tr><th>Customer</th><th>Email</th><th>Phone</th><th>Joined</th><th>Orders</th><th>Total Spent</th><th>Status</th><th>Action</th></tr></thead>
+            <tbody>
+                @* Render customer rows from backend *@
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+<script>gvBindTableSearch('custSearch', 'customersTable');</script>
+}

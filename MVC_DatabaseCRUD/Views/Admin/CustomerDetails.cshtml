@@ -1,0 +1,42 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Customer Details";
+    ViewData["AdminPage"] = "customers";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">CUSTOMER <span class="gv-gradient-text">DETAILS</span></div>
+        <div class="gv-admin-page-subtitle">Customer profile &amp; order history</div>
+    </div>
+    <a asp-controller="Admin" asp-action="Customers" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> All Customers</a>
+</div>
+
+<div class="row g-4">
+    <div class="col-lg-4">
+        <div class="gv-admin-card p-4 text-center">
+            <div class="gv-avatar gv-avatar-lg mx-auto mb-3"><i class="fas fa-user"></i></div>
+            <h4 class="mb-1">Customer Name</h4>
+            <div style="color:var(--gv-gray-light);font-size:14px;" class="mb-3">email@example.com</div>
+            <div class="text-start pt-3" style="border-top:1px solid var(--gv-border);font-size:14px;color:var(--gv-gray-light);">
+                Bind customer phone, address &amp; total spend here.
+            </div>
+        </div>
+    </div>
+
+    <div class="col-lg-8">
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-header">
+                <div class="gv-admin-card-title"><i class="fas fa-history me-2" style="color:var(--gv-blue)"></i>Customer Order History</div>
+            </div>
+            <div class="table-responsive">
+                <table class="gv-table">
+                    <thead><tr><th>Order ID</th><th>Date</th><th>Products</th><th>Total Amount</th><th>Status</th><th>Action</th></tr></thead>
+                    <tbody>
+                        @* Render customer order history rows from backend *@
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+</div>
