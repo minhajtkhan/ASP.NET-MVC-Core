@@ -21,6 +21,18 @@
             <thead><tr><th>Category</th><th>Description</th><th>Products</th><th>Status</th><th>Actions</th></tr></thead>
             <tbody>
                 @* Render categories from backend *@
+                <tr>
+                    <td class="text-white fw-semibold">Category Name</td>
+                    <td>Description</td>
+                    <td>0</td>
+                    <td><span class="gv-badge gv-badge-green">Active</span></td>
+                    <td>
+                        <div class="d-flex gap-1">
+                            <a asp-controller="Category" asp-action="Edit" class="btn-icon btn-icon-sm" title="Edit"><i class="fas fa-edit"></i></a>
+                            <a asp-controller="Category" asp-action="Delete" class="btn-icon btn-icon-sm" title="Delete"><i class="fas fa-trash text-danger"></i></a>
+                        </div>
+                    </td>
+                </tr>
             </tbody>
         </table>
     </div>

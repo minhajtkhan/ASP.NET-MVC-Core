@@ -1,12 +1,105 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databasecrud\\views\\category\\addcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|solutionrelative:views\\category\\addcategory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databasecrud\\views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|solutionrelative:views\\category\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databasecrud\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|solutionrelative:views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databasecrud\\controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|solutionrelative:controllers\\categorycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databasecrud\\views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DCB8E086-91D6-4F2E-A353-31CBD241423C}|MVC_DatabaseCRUD.csproj|solutionrelative:views\\category\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAAD8AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T11:43:53.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddCategory.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Category\\AddCategory.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\AddCategory.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Category\\AddCategory.cshtml",
+              "RelativeToolTip": "Views\\Category\\AddCategory.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T11:23:23.954Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Category\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Category\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Category\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T11:23:07.538Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Category\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Category\\Index.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Category\\Index.cshtml",
+              "RelativeToolTip": "Views\\Category\\Index.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-09T11:22:16.562Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CategoryController.cs",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Controllers\\CategoryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CategoryController.cs",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Controllers\\CategoryController.cs",
+              "RelativeToolTip": "Controllers\\CategoryController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwCcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-09T11:01:41.114Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

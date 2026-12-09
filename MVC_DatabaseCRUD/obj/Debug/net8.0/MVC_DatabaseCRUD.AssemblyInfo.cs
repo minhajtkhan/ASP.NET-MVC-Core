@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MVC_DatabaseCRUD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7a80c7c5594d71b0f4a09e8d42f4bca4fa8012c7")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+712e464b8df88330db83f9eda7fbca37344df5ae")]
 [assembly: System.Reflection.AssemblyProductAttribute("MVC_DatabaseCRUD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MVC_DatabaseCRUD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

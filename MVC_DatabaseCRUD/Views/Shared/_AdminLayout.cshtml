@@ -55,9 +55,7 @@
                     <i class="fas fa-layer-group"></i><span>Categories</span><i class="fas fa-chevron-right gv-admin-arrow"></i>
                 </button>
                 <div class="gv-admin-submenu @(active.StartsWith("categor")?"open":"")" id="sub-categories">
-                    <a asp-controller="Admin" asp-action="Categories" class="gv-admin-sublink @(active=="categories"?"active":"")">All Categories</a>
-                    <a asp-controller="Admin" asp-action="AddCategory" class="gv-admin-sublink @(active=="category-add"?"active":"")">Add Category</a>
-                    <a asp-controller="Admin" asp-action="EditCategory" class="gv-admin-sublink @(active=="category-edit"?"active":"")">Edit Category</a>
+                    <a asp-controller="Category" asp-action="Index" class="gv-admin-sublink @(active=="categories"?"active":"")">All Categories</a>
                 </div>
 
                 <a asp-controller="Admin" asp-action="Platforms" class="gv-admin-link @(active=="platforms"?"active":"")">

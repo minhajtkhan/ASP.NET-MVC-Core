@@ -1,0 +1,44 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Add Category";
+    ViewData["AdminPage"] = "category-add";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">ADD <span class="gv-gradient-text">CATEGORY</span></div>
+        <div class="gv-admin-page-subtitle">Create a new product category</div>
+    </div>
+    <a asp-controller="Category" asp-action="Index" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> All Categories</a>
+</div>
+
+<div class="row">
+    <div class="col-lg-7">
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-body">
+                <form method="post" enctype="multipart/form-data" id="addCatForm" class="needs-validation" novalidate>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Category Name *</label>
+                        <input type="text" name="CategoryName" class="gv-form-control" placeholder="Enter category name" required />
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Description</label>
+                        <textarea name="Description" rows="3" class="gv-form-control" placeholder="Enter description"></textarea>
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Category Status</label>
+                        <select name="Status" class="gv-form-control">
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-gv-primary"><i class="fas fa-save"></i> Save Category</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>gvBindImagePreview('catImgInput', 'catImgPreview');</script>
+}
