@@ -42,8 +42,7 @@
               "RelativeToolTip": "Views\\Shared\\_AdminLayout.cshtml",
               "ViewState": "AgIAACcAAAAAAAAAAAAAAD8AAAAuAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-09T11:43:53.838Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T11:43:53.838Z"
             },
             {
               "$type": "Document",
@@ -53,7 +52,7 @@
               "RelativeDocumentMoniker": "Views\\Category\\AddCategory.cshtml",
               "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseCRUD\\Views\\Category\\AddCategory.cshtml",
               "RelativeToolTip": "Views\\Category\\AddCategory.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAvAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-12-09T11:23:23.954Z",
               "EditorCaption": ""
@@ -68,8 +67,7 @@
               "RelativeToolTip": "Views\\Category\\Edit.cshtml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-09T11:23:07.538Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T11:23:07.538Z"
             },
             {
               "$type": "Document",
@@ -81,8 +79,7 @@
               "RelativeToolTip": "Views\\Category\\Index.cshtml",
               "ViewState": "AgIAABUAAAAAAAAAAAAAACsAAAAdAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-12-09T11:22:16.562Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T11:22:16.562Z"
             },
             {
               "$type": "Document",
@@ -94,8 +91,7 @@
               "RelativeToolTip": "Controllers\\CategoryController.cs",
               "ViewState": "AgIAABQAAAAAAAAAAAAwwCcAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-09T11:01:41.114Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-09T11:01:41.114Z"
             }
           ]
         }

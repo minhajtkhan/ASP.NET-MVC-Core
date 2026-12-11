@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#1E1B4B"/>
+      <stop offset="55%" stop-color="#0B0E17"/>
+      <stop offset="100%" stop-color="#08090D"/>
+    </radialGradient>
+    <linearGradient id="neon" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="55%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#39FF14"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <circle cx="400" cy="400" r="270" fill="none" stroke="#9333EA" stroke-opacity="0.2" stroke-width="2" stroke-dasharray="10 10"/>
+  <circle cx="400" cy="400" r="220" fill="none" stroke="#00D4FF" stroke-opacity="0.25" stroke-width="1.5"/>
+  <!-- Headband -->
+  <path d="M210 420 C210 215, 590 215, 590 420" fill="none" stroke="#1F2937" stroke-width="34" stroke-linecap="round"/>
+  <path d="M210 420 C210 215, 590 215, 590 420" fill="none" stroke="url(#neon)" stroke-width="5" stroke-linecap="round" filter="url(#glow)"/>
+  <path d="M265 275 C325 235, 475 235, 535 275" fill="none" stroke="#374151" stroke-width="20" stroke-linecap="round"/>
+  <!-- Left Earcup -->
+  <rect x="158" y="365" width="94" height="175" rx="44" fill="#111827" stroke="#374151" stroke-width="4"/>
+  <rect x="172" y="385" width="66" height="135" rx="33" fill="#08090D" stroke="#00D4FF" stroke-width="4" filter="url(#glow)"/>
+  <ellipse cx="205" cy="452" rx="18" ry="38" fill="#9333EA" fill-opacity="0.35" stroke="#9333EA" stroke-width="2"/>
+  <!-- Right Earcup -->
+  <rect x="548" y="365" width="94" height="175" rx="44" fill="#111827" stroke="#374151" stroke-width="4"/>
+  <rect x="562" y="385" width="66" height="135" rx="33" fill="#08090D" stroke="#9333EA" stroke-width="4" filter="url(#glow)"/>
+  <ellipse cx="595" cy="452" rx="18" ry="38" fill="#00D4FF" fill-opacity="0.35" stroke="#00D4FF" stroke-width="2"/>
+  <!-- Boom Mic -->
+  <path d="M205 530 Q215 615 340 620" fill="none" stroke="#4B5563" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="348" cy="620" r="12" fill="#111827" stroke="#39FF14" stroke-width="3" filter="url(#glow)"/>
+  <!-- Floor Reflection -->
+  <ellipse cx="400" cy="685" rx="220" ry="26" fill="#9333EA" fill-opacity="0.16"/>
+</svg>

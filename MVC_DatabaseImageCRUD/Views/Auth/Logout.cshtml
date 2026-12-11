@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "Logged Out";
+    // AuthController.Logout() only returns this view, so the session is cleared here.
+    Context.Session.Clear();
+}
+
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="row justify-content-center">
+            <div class="col-md-6 col-lg-5">
+                <div class="gv-glass p-4 p-md-5 text-center">
+                    <i class="fas fa-sign-out-alt fa-3x mb-3" style="color:var(--gv-purple)"></i>
+                    <h2 class="mb-2">You've been <span class="gv-gradient-text">logged out</span></h2>
+                    <p style="color:var(--gv-gray-light);">See you next time, player.</p>
+                    <div class="d-flex gap-2 justify-content-center mt-3">
+                        <a asp-controller="Auth" asp-action="Login" class="btn-gv-primary"><i class="fas fa-sign-in-alt"></i> Login Again</a>
+                        <a asp-controller="Home" asp-action="Index" class="btn-gv-outline"><i class="fas fa-home"></i> Home</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,35 @@
+@{
+    ViewData["Title"] = "PlayStation Store";
+    ViewData["ActivePage"] = "ps";
+}
+
+<section class="gv-page-header" style="background:linear-gradient(135deg,#041333,#08090D);border-bottom:1px solid rgba(0,112,255,0.4);">
+    <div class="gv-container">
+        <div class="row align-items-center g-4">
+            <div class="col-lg-8">
+                <span class="gv-badge gv-badge-ps mb-3" style="font-size:12px;padding:6px 14px;"><i class="fab fa-playstation me-1"></i>PLAYSTATION STORE</span>
+                <h1 class="gv-page-title">PLAYSTATION <span style="color:#0070ff;">STORE</span></h1>
+                <p style="color:var(--gv-gray-light);max-width:600px;" class="mt-2 mb-0">
+                    Explore PlayStation consoles, physical Blu-ray games, controllers, and accessories.
+                </p>
+            </div>
+            <div class="col-lg-4 text-lg-end">
+                <a asp-controller="Shop" asp-action="Index" class="btn-gv-blue"><i class="fas fa-th-large"></i> Browse All</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="row g-4" id="psProductsGrid">
+            @* Render PlayStation products from backend *@
+            <div class="col-12">
+                <div class="gv-glass p-5 text-center" style="color:var(--gv-gray-light);">
+                    <i class="fab fa-playstation fa-3x mb-3" style="color:#0070ff"></i>
+                    <p class="mb-0">PlayStation products will be rendered here from the backend.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

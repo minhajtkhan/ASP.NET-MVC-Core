@@ -1,0 +1,69 @@
+@{
+    ViewData["Title"] = "Shopping Cart";
+    ViewData["ActivePage"] = "cart";
+}
+
+<section class="gv-page-header">
+    <div class="gv-container">
+        <h1 class="gv-page-title">SHOPPING <span class="gv-gradient-text">CART</span></h1>
+        <div class="gv-breadcrumb">
+            <a asp-controller="Home" asp-action="Index">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:10px;"></i>
+            <span>Cart</span>
+        </div>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="row g-4">
+            <div class="col-lg-8">
+                <div class="gv-glass overflow-hidden">
+                    <div class="p-4 d-flex justify-content-between align-items-center" style="border-bottom:1px solid var(--gv-border);">
+                        <h5 class="mb-0" style="font-size:0.95rem;"><i class="fas fa-shopping-cart me-2" style="color:var(--gv-purple)"></i>Cart Items</h5>
+                    </div>
+                    <div id="cartItemsContainer" class="p-5 text-center" style="color:var(--gv-gray-light);">
+                        @* Render cart items from backend *@
+                        <i class="fas fa-shopping-basket fa-3x mb-3" style="color:var(--gv-purple)"></i>
+                        <h5 class="text-white">Your Cart is Empty</h5>
+                        <p class="mb-4">Items added from your backend cart will appear here.</p>
+                        <a asp-controller="Shop" asp-action="Index" class="btn-gv-primary">Browse Shop</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="gv-glass-purple p-4">
+                    <h5 class="mb-4" style="font-size:1rem;"><i class="fas fa-receipt me-2" style="color:var(--gv-blue)"></i>Order Summary</h5>
+
+                    <div class="d-flex justify-content-between mb-2" style="color:var(--gv-gray-light);">
+                        <span>Subtotal</span><strong class="text-white" id="cartSubtotal">$0.00</strong>
+                    </div>
+                    <div class="d-flex justify-content-between mb-2" style="color:var(--gv-gray-light);">
+                        <span>Shipping</span><strong style="color:var(--gv-green);" id="cartShipping">$0.00</strong>
+                    </div>
+                    <div class="d-flex justify-content-between mb-3" style="color:var(--gv-gray-light);">
+                        <span>Discount</span><strong style="color:var(--gv-green);" id="cartDiscount">-$0.00</strong>
+                    </div>
+
+                    <form method="post" class="d-flex gap-2 mb-4">
+                        <input type="text" name="CouponCode" class="gv-form-control" placeholder="Coupon code" />
+                        <button type="submit" class="btn-gv-outline px-3">Apply</button>
+                    </form>
+
+                    <div class="d-flex justify-content-between pt-3 mb-4" style="border-top:1px solid var(--gv-border);">
+                        <span style="font-family:var(--font-orbitron);font-weight:700;">TOTAL</span>
+                        <span class="gv-price-current" style="font-size:1.4rem;" id="cartTotal">$0.00</span>
+                    </div>
+
+                    <a asp-controller="Checkout" asp-action="Index" class="btn-gv-primary w-100 justify-content-center mb-3">
+                        Proceed to Checkout <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a asp-controller="Shop" asp-action="Index" class="btn-gv-ghost w-100 justify-content-center">
+                        <i class="fas fa-arrow-left"></i> Continue Shopping
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

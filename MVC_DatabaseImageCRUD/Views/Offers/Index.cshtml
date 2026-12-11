@@ -1,0 +1,49 @@
+@{
+    ViewData["Title"] = "Offers & Discounts";
+    ViewData["ActivePage"] = "offers";
+}
+
+<section class="gv-page-header">
+    <div class="gv-container">
+        <span class="gv-badge gv-badge-green mb-3"><i class="fas fa-bolt me-1"></i>PROMOTIONS</span>
+        <h1 class="gv-page-title">OFFERS &amp; <span class="gv-gradient-text-green">DISCOUNTS</span></h1>
+        <p style="color:var(--gv-gray-light);" class="mt-2 mb-0">Active offers, promo coupon codes, and discounted gaming products.</p>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="mb-5">
+            <div class="gv-section-pill">Promo Codes</div>
+            <h2 class="gv-section-title mb-4">Active <span class="gv-gradient-text">Coupons</span></h2>
+            <div class="row g-4" id="activeCouponsGrid">
+                @* Render active coupons from backend *@
+                <div class="col-12">
+                    <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">Active coupons will be rendered here from the backend.</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="mb-5">
+            <div class="gv-section-pill">Campaigns</div>
+            <h2 class="gv-section-title mb-4">Special <span class="gv-gradient-text">Offers</span></h2>
+            <div class="row g-4" id="specialOffersGrid">
+                @* Render offers from backend *@
+                <div class="col-12">
+                    <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">Special offers will be rendered here from the backend.</div>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <div class="gv-section-pill">Price Drops</div>
+            <h2 class="gv-section-title mb-4">Discounted <span class="gv-gradient-text-green">Products</span></h2>
+            <div class="row g-4" id="discountedProductsGrid">
+                @* Render discounted products from backend *@
+                <div class="col-12">
+                    <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">Discounted products will be rendered here from the backend.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,46 @@
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Edit Category";
+    ViewData["AdminPage"] = "category-edit";
+}
+@model MVC_DatabaseImageCRUD.Models.Category
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">EDIT <span class="gv-gradient-text">CATEGORY</span></div>
+        <div class="gv-admin-page-subtitle">Update existing category</div>
+    </div>
+    <a asp-controller="Category" asp-action="Index" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> All Categories</a>
+</div>
+
+<div class="row">
+    <div class="col-lg-7">
+        <div class="gv-admin-card">
+            <div class="gv-admin-card-body">
+                <form asp-controller="Category" asp-action="Edit" method="post" id="editCatForm" novalidate>
+                    <input type="hidden" asp-for="CategoryId" />
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Category Name *</label>
+                        <input type="text" asp-for="CategoryName" class="gv-form-control" required />
+                    </div>
+                   
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Description</label>
+                        <textarea asp-for="Description" rows="3" class="gv-form-control"></textarea>
+                    </div>
+                    <div class="gv-form-group">
+                        <label class="gv-form-label">Category Status</label>
+                        <select asp-for="Status" class="gv-form-control">
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-gv-primary"><i class="fas fa-save"></i> Update Category</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>gvBindImagePreview('editCatImg', 'editCatPreview');</script>
+}

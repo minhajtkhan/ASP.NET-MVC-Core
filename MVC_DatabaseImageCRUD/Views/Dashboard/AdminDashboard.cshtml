@@ -1,0 +1,10 @@
+﻿@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Admin Dashboard";
+    ViewData["AdminPage"] = "dashboard";
+}
+
+<div class="gv-glass p-4">
+    <h3>Welcome, @Context.Session.GetString("UserName")</h3>
+    <p class="mb-0">Total Registered Users: <strong>@ViewBag.TotalUsers</strong></p>
+</div>

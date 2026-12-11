@@ -1,0 +1,35 @@
+@{
+    ViewData["Title"] = "About Us";
+}
+
+<section class="gv-page-header">
+    <div class="gv-container">
+        <span class="gv-badge gv-badge-purple mb-2">ABOUT</span>
+        <h1 class="gv-page-title">ABOUT <span class="gv-gradient-text">GAMEVERSE</span></h1>
+        <div class="gv-breadcrumb">
+            <a asp-controller="Home" asp-action="Index">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:10px;"></i>
+            <span>About Us</span>
+        </div>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-6">
+                <div class="gv-section-pill">Our Story</div>
+                <h2 class="gv-section-title mb-3">About <span class="gv-gradient-text">GAMEVERSE</span></h2>
+                <div style="color:var(--gv-gray-light);line-height:1.8;">
+                    @* Render About Us CMS content from backend *@
+                    Bind your About Us page content from your backend CMS here.
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="gv-animated-border p-1">
+                    <img src="/images/hero-cyberpunk.jpg" alt="GAMEVERSE" class="w-100 rounded-3" />
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

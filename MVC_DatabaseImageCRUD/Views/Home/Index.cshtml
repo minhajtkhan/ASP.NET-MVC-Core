@@ -1,0 +1,262 @@
+@{
+    ViewData["Title"] = "Home";
+    ViewData["ActivePage"] = "home";
+}
+
+<!-- ==================== HERO SECTION ==================== -->
+<section class="gv-hero">
+    <div class="gv-hero-bg">
+        <img src="/images/hero-cyberpunk.jpg" alt="GAMEVERSE Hero Banner" />
+        <div class="gv-hero-overlay"></div>
+    </div>
+    <div class="gv-orb gv-orb-purple"></div>
+    <div class="gv-orb gv-orb-blue"></div>
+    <div class="gv-orb gv-orb-green"></div>
+
+    <div class="gv-container gv-hero-content py-5">
+        <div class="row align-items-center g-5">
+            <div class="col-lg-7">
+                <div class="gv-hero-badge">
+                    <i class="fas fa-bolt" style="color:var(--gv-green)"></i>
+                    NEXT-GEN GAMING MARKETPLACE
+                </div>
+                <h1 class="gv-hero-title">
+                    LEVEL UP YOUR <span class="gv-gradient-text">GAMING REALITY</span>
+                </h1>
+                <p class="gv-hero-desc">
+                    <!-- Bind hero subtitle from backend Homepage / Banner CMS -->
+                    Discover PlayStation &amp; Xbox consoles, physical game CDs, and pro-grade gaming accessories.
+                </p>
+                <div class="gv-hero-actions">
+                    <a asp-controller="Shop" asp-action="Index" class="btn-gv-primary">
+                        <i class="fas fa-shopping-bag"></i> Explore Marketplace
+                    </a>
+                    <a asp-controller="Offers" asp-action="Index" class="btn-gv-blue">
+                        <i class="fas fa-bolt"></i> View Offers
+                    </a>
+                    <a asp-controller="Shop" asp-action="PlayStation" class="btn-gv-outline">
+                        <i class="fab fa-playstation"></i> PlayStation Store
+                    </a>
+                </div>
+            </div>
+
+            <div class="col-lg-5">
+                <div class="gv-animated-border p-1 gv-animate-float">
+                    <div class="gv-glass p-4" style="background:rgba(13,17,23,0.92);">
+                        <!-- Bind Hero Featured Product from backend -->
+                        <div class="d-flex justify-content-between align-items-center mb-3">
+                            <span class="gv-badge gv-badge-green"><i class="fas fa-fire me-1"></i>FEATURED</span>
+                            <span class="gv-badge gv-badge-purple">PLATFORM</span>
+                        </div>
+                        <img src="/images/ps5-console.jpg" alt="Featured Product" class="w-100 rounded-3 mb-3" style="aspect-ratio:4/3;object-fit:cover;" />
+                        <h4 class="mb-1" style="font-size:1.05rem;">Featured Product Title</h4>
+                        <p style="font-size:13px;color:var(--gv-gray-light);" class="mb-3">Product short highlights rendered from backend.</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="gv-price-current" style="font-size:1.4rem;">$0.00</span>
+                            <a asp-controller="Shop" asp-action="Details" class="btn-gv-primary" style="padding:9px 18px;font-size:12px;">
+                                View Details <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== FEATURED CATEGORIES ==================== -->
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="gv-section-header d-flex justify-content-between align-items-end flex-wrap gap-3">
+            <div>
+                <div class="gv-section-pill">Categories</div>
+                <h2 class="gv-section-title">Featured <span class="gv-gradient-text">Categories</span></h2>
+            </div>
+            <a asp-controller="Shop" asp-action="Index" class="btn-gv-outline" style="padding:8px 20px;font-size:12px;">All Categories <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="row g-4" id="featuredCategoriesGrid">
+            @* Render Featured Categories from backend here *@
+            <div class="col-12">
+                <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">
+                    <i class="fas fa-layer-group fa-2x mb-2" style="color:var(--gv-purple)"></i>
+                    <div>Featured Categories will be rendered here from the backend.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== GAMING CONSOLES ==================== -->
+<section class="gv-section-sm" style="background:rgba(17,24,39,0.35);border-top:1px solid var(--gv-border);border-bottom:1px solid var(--gv-border);">
+    <div class="gv-container">
+        <div class="gv-section-header d-flex justify-content-between align-items-end flex-wrap gap-3">
+            <div>
+                <div class="gv-section-pill">Consoles</div>
+                <h2 class="gv-section-title">Gaming <span class="gv-gradient-text">Consoles</span></h2>
+            </div>
+            <a asp-controller="Shop" asp-action="Index" class="btn-gv-ghost">View All Consoles <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="row g-4" id="gamingConsolesGrid">
+            @* Render Consoles from backend here *@
+            <div class="col-12">
+                <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">
+                    <i class="fas fa-tv fa-2x mb-2" style="color:var(--gv-blue)"></i>
+                    <div>Gaming Consoles will be rendered here from the backend.</div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== TRENDING GAMES ==================== -->
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="gv-section-header d-flex justify-content-between align-items-end flex-wrap gap-3">
+            <div>
+                <div class="gv-section-pill">Trending</div>
+                <h2 class="gv-section-title">Trending <span class="gv-gradient-text">Games</span></h2>
+            </div>
+            <a asp-controller="Shop" asp-action="Index" class="btn-gv-outline" style="padding:8px 20px;font-size:12px;">View All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="row g-4" id="trendingGamesGrid">
+            @* Loop Trending Games using _ProductCard partial *@
+            <div class="col-12">
+                <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">
+                    Trending Games will be rendered here from the backend.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== PROMOTIONAL BANNERS ==================== -->
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="row g-4">
+            <div class="col-lg-6">
+                <div class="gv-promo-banner gv-promo-purple">
+                    <div>
+                        <span class="gv-badge gv-badge-ps mb-2"><i class="fab fa-playstation me-1"></i>PLAYSTATION</span>
+                        <h3 class="mb-2">PlayStation Store</h3>
+                        <p style="color:var(--gv-gray-light);font-size:14px;" class="mb-4">Bind PlayStation promotional banner content from backend.</p>
+                        <a asp-controller="Shop" asp-action="PlayStation" class="btn-gv-primary">Shop PlayStation <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6">
+                <div class="gv-promo-banner gv-promo-blue">
+                    <div>
+                        <span class="gv-badge gv-badge-xbox mb-2"><i class="fab fa-xbox me-1"></i>XBOX</span>
+                        <h3 class="mb-2">Xbox Store</h3>
+                        <p style="color:var(--gv-gray-light);font-size:14px;" class="mb-4">Bind Xbox promotional banner content from backend.</p>
+                        <a asp-controller="Shop" asp-action="Xbox" class="btn-gv-blue">Shop Xbox <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== LATEST RELEASES ==================== -->
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="gv-section-header d-flex justify-content-between align-items-end flex-wrap gap-3">
+            <div>
+                <div class="gv-section-pill">New Arrivals</div>
+                <h2 class="gv-section-title">Latest <span class="gv-gradient-text-green">Releases</span></h2>
+            </div>
+            <a asp-controller="Shop" asp-action="Index" class="btn-gv-ghost">See All <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="row g-4" id="latestReleasesGrid">
+            @* Loop Latest Releases from backend *@
+            <div class="col-12">
+                <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">
+                    Latest Releases will be rendered here from the backend.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== SPECIAL OFFERS ==================== -->
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="gv-glass-neon p-4 p-md-5">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7">
+                    <span class="gv-badge gv-badge-green mb-3"><i class="fas fa-bolt me-1"></i>SPECIAL OFFERS</span>
+                    <h2 class="gv-section-title mb-2">Exclusive <span class="gv-gradient-text-green">Gaming Deals</span></h2>
+                    <p style="color:var(--gv-gray-light);" class="mb-4">Bind active campaign headline and countdown end time from backend.</p>
+                    <a asp-controller="Offers" asp-action="Index" class="btn-gv-green"><i class="fas fa-fire"></i> Explore Offers</a>
+                </div>
+                <div class="col-lg-5 d-flex justify-content-lg-end">
+                    <div class="gv-countdown-wrap">
+                        <div class="gv-countdown-unit"><div class="gv-countdown-num" id="cd-days">00</div><div class="gv-countdown-label">Days</div></div>
+                        <div class="gv-countdown-unit"><div class="gv-countdown-num" id="cd-hours">00</div><div class="gv-countdown-label">Hours</div></div>
+                        <div class="gv-countdown-unit"><div class="gv-countdown-num" id="cd-mins">00</div><div class="gv-countdown-label">Mins</div></div>
+                        <div class="gv-countdown-unit"><div class="gv-countdown-num" id="cd-secs">00</div><div class="gv-countdown-label">Secs</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== BEST SELLERS ==================== -->
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="gv-section-header d-flex justify-content-between align-items-end flex-wrap gap-3">
+            <div>
+                <div class="gv-section-pill">Top Picks</div>
+                <h2 class="gv-section-title">Best <span class="gv-gradient-text">Sellers</span></h2>
+            </div>
+            <a asp-controller="Shop" asp-action="Index" class="btn-gv-outline" style="padding:8px 20px;font-size:12px;">View All</a>
+        </div>
+        <div class="row g-4" id="bestSellersGrid">
+            @* Loop Best Sellers from backend *@
+            <div class="col-12">
+                <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">
+                    Best Sellers will be rendered here from the backend.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== GAMING ACCESSORIES ==================== -->
+<section class="gv-section-sm" style="background:rgba(17,24,39,0.35);border-top:1px solid var(--gv-border);">
+    <div class="gv-container">
+        <div class="gv-section-header d-flex justify-content-between align-items-end flex-wrap gap-3">
+            <div>
+                <div class="gv-section-pill">Gear</div>
+                <h2 class="gv-section-title">Gaming <span class="gv-gradient-text">Accessories</span></h2>
+            </div>
+            <a asp-controller="Shop" asp-action="Accessories" class="btn-gv-blue" style="padding:8px 20px;font-size:12px;">All Accessories <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="row g-4" id="accessoriesGrid">
+            @* Loop Accessories from backend *@
+            <div class="col-12">
+                <div class="gv-glass p-4 text-center" style="color:var(--gv-gray-light);">
+                    Gaming Accessories will be rendered here from the backend.
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ==================== NEWSLETTER ==================== -->
+<section class="gv-section">
+    <div class="gv-container">
+        <div class="gv-newsletter">
+            <span class="gv-section-pill">Newsletter</span>
+            <h2 class="gv-section-title mt-2">Subscribe For <span class="gv-gradient-text">Drops &amp; Deals</span></h2>
+            <p style="color:var(--gv-gray-light);max-width:540px;margin:0 auto;">Get notified about new physical game CDs, console restocks, and special offers.</p>
+            <form method="post" class="gv-newsletter-form">
+                <input type="email" name="Email" required class="gv-newsletter-input" placeholder="Enter your email address..." />
+                <button type="submit" class="btn-gv-primary justify-content-center"><i class="fas fa-paper-plane"></i> Subscribe</button>
+            </form>
+        </div>
+    </div>
+</section>

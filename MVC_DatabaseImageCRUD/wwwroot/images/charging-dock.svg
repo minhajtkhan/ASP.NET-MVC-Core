@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg2" cx="50%" cy="45%" r="65%">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#08090D"/>
+    </radialGradient>
+    <linearGradient id="cyber" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D4FF"/>
+      <stop offset="100%" stop-color="#9333EA"/>
+    </linearGradient>
+    <filter id="g2" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg2)"/>
+  <polygon points="140,620 660,620 710,700 90,700" fill="#0B0F1A" stroke="#1F2937" stroke-width="2"/>
+  <!-- Charging Dock Base -->
+  <rect x="210" y="510" width="380" height="58" rx="18" fill="#111827" stroke="url(#cyber)" stroke-width="3" filter="url(#g2)"/>
+  <line x1="250" y1="539" x2="550" y2="539" stroke="#39FF14" stroke-width="4" stroke-linecap="round" filter="url(#g2)"/>
+  <!-- Dual Charging Cradles -->
+  <path d="M275 510 L295 425 L360 425 L370 510 Z" fill="#1F2937" stroke="#00D4FF" stroke-width="2"/>
+  <path d="M430 510 L440 425 L505 425 L525 510 Z" fill="#1F2937" stroke="#9333EA" stroke-width="2"/>
+  <!-- Left Mini Controller Silhouette -->
+  <rect x="255" y="305" width="145" height="92" rx="34" fill="#111827" stroke="#00D4FF" stroke-width="3"/>
+  <circle cx="295" cy="350" r="14" fill="#08090D" stroke="#00D4FF" stroke-width="2"/>
+  <circle cx="360" cy="350" r="14" fill="#08090D" stroke="#9333EA" stroke-width="2"/>
+  <!-- Right Mini Controller Silhouette -->
+  <rect x="415" y="305" width="145" height="92" rx="34" fill="#111827" stroke="#9333EA" stroke-width="3"/>
+  <circle cx="455" cy="350" r="14" fill="#08090D" stroke="#39FF14" stroke-width="2"/>
+  <circle cx="520" cy="350" r="14" fill="#08090D" stroke="#00D4FF" stroke-width="2"/>
+  <!-- Pulse Rings -->
+  <circle cx="400" cy="210" r="56" fill="none" stroke="#00D4FF" stroke-opacity="0.4" stroke-width="3" stroke-dasharray="14 8"/>
+  <path d="M392 185 L414 185 L398 212 L416 212 L386 242 L396 216 L380 216 Z" fill="#39FF14" filter="url(#g2)"/>
+</svg>

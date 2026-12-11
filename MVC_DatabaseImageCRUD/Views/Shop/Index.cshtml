@@ -1,0 +1,97 @@
+@{
+    ViewData["Title"] = "Shop";
+    ViewData["ActivePage"] = "shop";
+}
+
+<section class="gv-page-header">
+    <div class="gv-container">
+        <h1 class="gv-page-title">GAMEVERSE <span class="gv-gradient-text">SHOP</span></h1>
+        <div class="gv-breadcrumb">
+            <a asp-controller="Home" asp-action="Index">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:10px;"></i>
+            <span>Shop</span>
+        </div>
+    </div>
+</section>
+
+<section class="gv-section-sm">
+    <div class="gv-container">
+        <div class="row g-4">
+            <!-- Filter Sidebar -->
+            <div class="col-lg-3">
+                <form method="get" class="gv-filter-sidebar">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <div class="gv-filter-title mb-0 border-0 pb-0"><i class="fas fa-sliders-h me-2"></i>Filters</div>
+                        <button type="reset" class="btn-gv-ghost py-1 px-2" style="font-size:11px;">Reset</button>
+                    </div>
+
+                    <div class="gv-filter-group">
+                        <div class="gv-filter-group-title">Category</div>
+                        <select name="category" class="gv-form-control">
+                            <option value="">All Categories</option>
+                            @* Populate categories from backend *@
+                        </select>
+                    </div>
+
+                    <div class="gv-filter-group">
+                        <div class="gv-filter-group-title">Platform</div>
+                        <select name="platform" class="gv-form-control">
+                            <option value="">All Platforms</option>
+                            @* Populate platforms from backend *@
+                        </select>
+                    </div>
+
+                    <div class="gv-filter-group">
+                        <div class="gv-filter-group-title">Condition</div>
+                        <select name="condition" class="gv-form-control">
+                            <option value="">All Conditions</option>
+                            <option value="New">New</option>
+                            <option value="Pre-Owned">Pre-Owned</option>
+                        </select>
+                    </div>
+
+                    <div class="gv-filter-group">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <div class="gv-filter-group-title mb-0">Max Price</div>
+                            <span style="font-family:var(--font-orbitron);color:var(--gv-blue);font-size:13px;" id="priceLabel">$1000</span>
+                        </div>
+                        <input type="range" name="maxPrice" class="gv-price-range" id="priceRange" min="0" max="1000" step="10" value="1000"
+                               oninput="document.getElementById('priceLabel').textContent='$'+this.value" />
+                    </div>
+
+                    <button type="submit" class="btn-gv-primary w-100 justify-content-center">Apply Filters</button>
+                </form>
+            </div>
+
+            <!-- Product Grid Area -->
+            <div class="col-lg-9">
+                <form method="get" class="gv-glass p-3 mb-4 d-flex flex-wrap gap-3 align-items-center justify-content-between">
+                    <div class="position-relative flex-grow-1" style="min-width:220px;">
+                        <input type="text" name="q" class="gv-form-control pe-5" id="shopSearch" placeholder="Search consoles, physical CDs, accessories..." />
+                        <i class="fas fa-search position-absolute" style="right:16px;top:50%;transform:translateY(-50%);color:var(--gv-gray);"></i>
+                    </div>
+                    <div class="d-flex align-items-center gap-3">
+                        <select name="sort" class="gv-form-control" style="width:auto;min-width:185px;">
+                            <option value="featured">Sort: Featured</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="rating-desc">Top Rated</option>
+                            <option value="newest">Latest Releases</option>
+                        </select>
+                    </div>
+                </form>
+
+                <div class="row g-4" id="shopProductGrid">
+                    @* Loop products from backend using _ProductCard partial *@
+                    <div class="col-12">
+                        <div class="gv-glass p-5 text-center" style="color:var(--gv-gray-light);">
+                            <i class="fas fa-gamepad fa-3x mb-3" style="color:var(--gv-purple)"></i>
+                            <h5 class="text-white">Product Grid</h5>
+                            <p class="mb-0">Render your backend products here.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>

@@ -1,0 +1,150 @@
+@model MVC_DatabaseImageCRUD.Models.Product
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "Add Product";
+    ViewData["AdminPage"] = "product-add";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">ADD NEW <span class="gv-gradient-text">PRODUCT</span></div>
+        <div class="gv-admin-page-subtitle">Create a new product listing</div>
+    </div>
+    <a asp-controller="Product" asp-action="Index" class="btn-gv-ghost"><i class="fas fa-arrow-left"></i> Back to Products</a>
+</div>
+
+<form asp-controller="Product" asp-action="Create" method="post" enctype="multipart/form-data">
+    <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+    <div class="row g-4">
+        <div class="col-lg-8">
+            <div class="gv-admin-card mb-4">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Core Information</div></div>
+                <div class="gv-admin-card-body">
+                    <div class="gv-form-group">
+                        <label asp-for="ProductName" class="gv-form-label">Product Name *</label>
+                        <input asp-for="ProductName" class="gv-form-control" maxlength="200" placeholder="Enter product name" required />
+                        <span asp-validation-for="ProductName" class="text-danger small"></span>
+                    </div>
+                    <div class="gv-form-group">
+                        <label asp-for="Description" class="gv-form-label">Product Description *</label>
+                        <textarea asp-for="Description" rows="4" class="gv-form-control" placeholder="Enter product description" required></textarea>
+                        <span asp-validation-for="Description" class="text-danger small"></span>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label asp-for="CategoryId" class="gv-form-label">Category *</label>
+                            <select asp-for="CategoryId" asp-items="@(ViewBag.Categories as SelectList)" class="gv-form-control" required>
+                                <option value="">-- Select Category --</option>
+                            </select>
+                            <span asp-validation-for="CategoryId" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="PlatformId" class="gv-form-label">Platform ID *</label>
+                            <input asp-for="PlatformId" type="number" class="gv-form-control" min="1" required />
+                            <span asp-validation-for="PlatformId" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-4">
+                            <label asp-for="Brand" class="gv-form-label">Brand *</label>
+                            <input asp-for="Brand" class="gv-form-control" maxlength="150" placeholder="Enter brand" required />
+                            <span asp-validation-for="Brand" class="text-danger small"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gv-admin-card mb-4">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Pricing, Inventory &amp; Specifications</div></div>
+                <div class="gv-admin-card-body">
+                    <div class="row g-3 mb-3">
+                        <div class="col-md-3">
+                            <label asp-for="RegularPrice" class="gv-form-label">Regular Price *</label>
+                            <input asp-for="RegularPrice" type="number" step="0.01" min="0" class="gv-form-control" required />
+                            <span asp-validation-for="RegularPrice" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-3">
+                            <label asp-for="DiscountPrice" class="gv-form-label">Discount Price</label>
+                            <input asp-for="DiscountPrice" type="number" step="0.01" min="0" class="gv-form-control" />
+                            <span asp-validation-for="DiscountPrice" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-3">
+                            <label asp-for="StockQuantity" class="gv-form-label">Stock Quantity *</label>
+                            <input asp-for="StockQuantity" type="number" min="0" class="gv-form-control" required />
+                            <span asp-validation-for="StockQuantity" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-3">
+                            <label asp-for="Condition" class="gv-form-label">Condition *</label>
+                            <input asp-for="Condition" class="gv-form-control" maxlength="50" list="conditionOptions" required />
+                            <datalist id="conditionOptions">
+                                <option value="New"></option>
+                                <option value="Like New"></option>
+                                <option value="Used"></option>
+                                <option value="Refurbished"></option>
+                            </datalist>
+                            <span asp-validation-for="Condition" class="text-danger small"></span>
+                        </div>
+                    </div>
+                    <div class="row g-3">
+                        <div class="col-md-4">
+                            <label asp-for="ReleaseDate" class="gv-form-label">Release Date</label>
+                            <input asp-for="ReleaseDate" type="date" class="gv-form-control" />
+                            <span asp-validation-for="ReleaseDate" class="text-danger small"></span>
+                        </div>
+                        <div class="col-md-8">
+                            <label asp-for="Specifications" class="gv-form-label">Specifications</label>
+                            <textarea asp-for="Specifications" rows="3" class="gv-form-control" placeholder="Enter specifications"></textarea>
+                            <span asp-validation-for="Specifications" class="text-danger small"></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-lg-4">
+            <div class="gv-admin-card mb-4">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Product Image *</div></div>
+                <div class="gv-admin-card-body">
+                    <label class="gv-upload-zone d-block mb-3" for="imageFileInput">
+                        <i class="fas fa-cloud-upload-alt"></i>
+                        <div class="fw-bold text-white">Click to Upload Image</div>
+                        <small>PNG, JPG, WEBP</small>
+                    </label>
+                    <input type="file" name="ImageFile" id="imageFileInput" accept="image/*" class="gv-form-control mb-3" required />
+                    <img id="imagePreview" alt="Preview" class="w-100 rounded-3" style="max-height:200px;object-fit:cover;display:none;" />
+                </div>
+            </div>
+
+            <div class="gv-admin-card">
+                <div class="gv-admin-card-header"><div class="gv-admin-card-title">Publish Settings</div></div>
+                <div class="gv-admin-card-body">
+                    <div class="gv-form-group">
+                        <label asp-for="PublishStatus" class="gv-form-label">Publish Status *</label>
+                        <select asp-for="PublishStatus" class="gv-form-control" required>
+                            <option value="Draft">Draft</option>
+                            <option value="Published">Published</option>
+                            <option value="Archived">Archived</option>
+                        </select>
+                        <span asp-validation-for="PublishStatus" class="text-danger small"></span>
+                    </div>
+                    <div class="form-check form-switch mb-3">
+                        <input asp-for="IsFeatured" class="form-check-input" />
+                        <label asp-for="IsFeatured" class="form-check-label text-white">Featured Product</label>
+                    </div>
+                    <div class="form-check form-switch mb-4">
+                        <input asp-for="IsBestSeller" class="form-check-input" />
+                        <label asp-for="IsBestSeller" class="form-check-label text-white">Best Seller</label>
+                    </div>
+                    <button type="submit" class="btn-gv-primary w-100 justify-content-center">
+                        <i class="fas fa-save"></i> Save Product
+                    </button>
+                    <a asp-controller="Product" asp-action="Index" class="btn-gv-ghost w-100 justify-content-center mt-2">Cancel</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</form>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>gvBindImagePreview('imageFileInput', 'imagePreview');</script>
+}

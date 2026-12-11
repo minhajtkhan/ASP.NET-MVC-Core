@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databaseimagecrud\\views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|solutionrelative:views\\product\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databaseimagecrud\\views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|solutionrelative:views\\product\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databaseimagecrud\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|solutionrelative:views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|c:\\users\\minhajkhan\\desktop\\aspnetmvccore\\mvc_databaseimagecrud\\views\\dashboard\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{660E69FD-67AB-4176-9F55-7CC3EB9F1379}|MVC_DatabaseImageCRUD.csproj|solutionrelative:views\\dashboard\\userdashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Product\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Create.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Product\\Create.cshtml",
+              "RelativeToolTip": "Views\\Product\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T11:30:37.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Product\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Product\\Edit.cshtml",
+              "RelativeToolTip": "Views\\Product\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T11:30:32.715Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product\\Index.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T11:29:54.539Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserDashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Dashboard\\UserDashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Dashboard\\UserDashboard.cshtml",
+              "ToolTip": "C:\\Users\\minhajkhan\\Desktop\\ASPNETMVCCore\\MVC_DatabaseImageCRUD\\Views\\Dashboard\\UserDashboard.cshtml",
+              "RelativeToolTip": "Views\\Dashboard\\UserDashboard.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-11T11:27:45.231Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

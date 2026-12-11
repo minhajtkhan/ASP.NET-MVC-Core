@@ -1,0 +1,139 @@
+@model List<MVC_DatabaseImageCRUD.Models.Product>
+@{
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+    ViewData["Title"] = "All Products";
+    ViewData["AdminPage"] = "products";
+}
+
+<div class="gv-admin-page-header">
+    <div>
+        <div class="gv-admin-page-title">PRODUCT <span class="gv-gradient-text">MANAGEMENT</span></div>
+        <div class="gv-admin-page-subtitle">Manage consoles, physical game CDs &amp; accessories</div>
+    </div>
+    <a asp-controller="Product" asp-action="Create" class="btn-gv-primary"><i class="fas fa-plus"></i> Add New Product</a>
+</div>
+
+<div class="gv-admin-card">
+    <div class="gv-admin-card-header">
+        <div class="d-flex flex-wrap gap-2 align-items-center justify-content-between flex-grow-1">
+            <input type="text" id="productSearchInput" class="gv-form-control" style="max-width:300px;" placeholder="Search products..." />
+            <span class="gv-badge gv-badge-purple">Total Products: @(Model?.Count ?? 0)</span>
+        </div>
+    </div>
+
+    <div class="table-responsive">
+        <table class="gv-table" id="productsTable">
+            <thead>
+                <tr>
+                    <th>Image</th>
+                    <th>Product</th>
+                    <th>Category</th>
+                    <th>Brand / Platform</th>
+                    <th>Price</th>
+                    <th>Stock</th>
+                    <th>Condition</th>
+                    <th>Status</th>
+                    <th>Release Date</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model == null || !Model.Any())
+                {
+                    <tr>
+                        <td colspan="10" class="text-center py-5">
+                            <i class="fas fa-box-open fa-2x mb-2 d-block" style="color:var(--gv-purple)"></i>
+                            No products found.
+                            <a asp-controller="Product" asp-action="Create" style="color:var(--gv-blue)">Add your first product</a>
+                        </td>
+                    </tr>
+                }
+                else
+                {
+                    foreach (var item in Model)
+                    {
+                        var statusBadge = item.PublishStatus switch
+                        {
+                            "Published" => "gv-badge-green",
+                            "Draft" => "gv-badge-yellow",
+                            "Archived" => "gv-badge-gray",
+                            _ => "gv-badge-blue"
+                        };
+                        var descSnippet = string.IsNullOrWhiteSpace(item.Description)
+                            ? ""
+                            : (item.Description.Length > 60 ? item.Description.Substring(0, 60) + "..." : item.Description);
+
+                        <tr>
+                            <td>
+                                @if (!string.IsNullOrEmpty(item.ProductImage))
+                                {
+                                    <img src="@item.ProductImage" alt="@item.ProductName" class="rounded-3" style="width:56px;height:56px;object-fit:cover;border:1px solid var(--gv-border);" />
+                                }
+                                else
+                                {
+                                    <div class="rounded-3 d-flex align-items-center justify-content-center" style="width:56px;height:56px;border:1px solid var(--gv-border);color:var(--gv-gray);">
+                                        <i class="fas fa-image"></i>
+                                    </div>
+                                }
+                            </td>
+                            <td>
+                                <div class="text-white fw-semibold">@item.ProductName</div>
+                                @if (!string.IsNullOrEmpty(descSnippet))
+                                {
+                                    <small style="color:var(--gv-gray);">@descSnippet</small>
+                                }
+                                <div class="d-flex gap-1 mt-1">
+                                    @if (item.IsFeatured)
+                                    {
+                                        <span class="gv-badge gv-badge-purple">Featured</span>
+                                    }
+                                    @if (item.IsBestSeller)
+                                    {
+                                        <span class="gv-badge gv-badge-blue">Best Seller</span>
+                                    }
+                                </div>
+                            </td>
+                            <td>@(item.Category?.CategoryName ?? "N/A")</td>
+                            <td>
+                                <div>@item.Brand</div>
+                                <small style="color:var(--gv-gray);">Platform #@item.PlatformId</small>
+                            </td>
+                            <td>
+                                @if (item.DiscountPrice.HasValue)
+                                {
+                                    <div class="fw-semibold" style="color:var(--gv-green);">@item.DiscountPrice.Value.ToString("N2")</div>
+                                    <small class="text-decoration-line-through" style="color:var(--gv-gray);">@item.RegularPrice.ToString("N2")</small>
+                                }
+                                else
+                                {
+                                    <div class="fw-semibold text-white">@item.RegularPrice.ToString("N2")</div>
+                                }
+                            </td>
+                            <td>
+                                <span class="gv-badge @(item.StockQuantity > 0 ? "gv-badge-green" : "gv-badge-red")">@item.StockQuantity</span>
+                            </td>
+                            <td>@item.Condition</td>
+                            <td><span class="gv-badge @statusBadge">@item.PublishStatus</span></td>
+                            <td>@(item.ReleaseDate?.ToString("yyyy-MM-dd") ?? "-")</td>
+                            <td>
+                                <div class="d-flex gap-1">
+                                    <a asp-controller="Product" asp-action="Edit" asp-route-id="@item.ProductId" class="btn-icon btn-icon-sm" title="Edit">
+                                        <i class="fas fa-edit"></i>
+                                    </a>
+                                    <a asp-controller="Product" asp-action="Delete" asp-route-id="@item.ProductId" class="btn-icon btn-icon-sm" title="Delete"
+                                       onclick="return confirm('Are you sure you want to delete this product?');">
+                                        <i class="fas fa-trash text-danger"></i>
+                                    </a>
+                                </div>
+                            </td>
+                        </tr>
+                    }
+                }
+            </tbody>
+        </table>
+    </div>
+</div>
+
+@section Scripts {
+    <script>gvBindTableSearch('productSearchInput', 'productsTable');</script>
+}
